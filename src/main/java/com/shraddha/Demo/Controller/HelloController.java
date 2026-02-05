@@ -10,4 +10,8 @@ public class HelloController {
     public String hello() {
         return "Hello API Working Successfully";
     }
+    @GetMapping("/HellWorld")
+    public String HelloWorld(){
+        return "Hello World";
+    }
 }
